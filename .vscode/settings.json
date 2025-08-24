@@ -1,0 +1,10 @@
+{
+    "python.testing.pytestArgs": [
+        "python-agent-game"
+    ],
+    "python.testing.unittestEnabled": false,
+    "python.testing.pytestEnabled": true,
+    "python.analysis.extraPaths": [
+        "./python-agent-game/src"
+    ]
+}
